@@ -1,0 +1,6 @@
+E:\FT\SPT4\Client\DLLS\RunStutterFix\bin\Debug\RunStutterFix.dll
+E:\FT\SPT4\Client\DLLS\RunStutterFix\bin\Debug\RunStutterFix.pdb
+E:\FT\SPT4\Client\DLLS\RunStutterFix\obj\Debug\RunStutterFix.csproj.AssemblyReference.cache
+E:\FT\SPT4\Client\DLLS\RunStutterFix\obj\Debug\RunStutterFix.csproj.CoreCompileInputs.cache
+E:\FT\SPT4\Client\DLLS\RunStutterFix\obj\Debug\RunStutterFix.dll
+E:\FT\SPT4\Client\DLLS\RunStutterFix\obj\Debug\RunStutterFix.pdb

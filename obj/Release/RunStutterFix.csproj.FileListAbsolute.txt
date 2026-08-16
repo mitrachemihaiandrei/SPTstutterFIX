@@ -1,0 +1,15 @@
+C:\Users\Administrator\Documents\Playground\analysis\reloadfix\RunStutterFix\bin\Release\RunStutterFix.dll
+C:\Users\Administrator\Documents\Playground\analysis\reloadfix\RunStutterFix\bin\Release\RunStutterFix.pdb
+C:\Users\Administrator\Documents\Playground\analysis\reloadfix\RunStutterFix\obj\Release\RunStutterFix.csproj.AssemblyReference.cache
+C:\Users\Administrator\Documents\Playground\analysis\reloadfix\RunStutterFix\obj\Release\RunStutterFix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Documents\Playground\analysis\reloadfix\RunStutterFix\obj\Release\RunStutterFix.AssemblyInfoInputs.cache
+C:\Users\Administrator\Documents\Playground\analysis\reloadfix\RunStutterFix\obj\Release\RunStutterFix.AssemblyInfo.cs
+C:\Users\Administrator\Documents\Playground\analysis\reloadfix\RunStutterFix\obj\Release\RunStutterFix.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Documents\Playground\analysis\reloadfix\RunStutterFix\obj\Release\RunStutterFix.dll
+C:\Users\Administrator\Documents\Playground\analysis\reloadfix\RunStutterFix\obj\Release\RunStutterFix.pdb
+E:\FT\SPT4\Client\DLLS\RunStutterFix\bin\Release\RunStutterFix.dll
+E:\FT\SPT4\Client\DLLS\RunStutterFix\bin\Release\RunStutterFix.pdb
+E:\FT\SPT4\Client\DLLS\RunStutterFix\obj\Release\RunStutterFix.csproj.AssemblyReference.cache
+E:\FT\SPT4\Client\DLLS\RunStutterFix\obj\Release\RunStutterFix.csproj.CoreCompileInputs.cache
+E:\FT\SPT4\Client\DLLS\RunStutterFix\obj\Release\RunStutterFix.dll
+E:\FT\SPT4\Client\DLLS\RunStutterFix\obj\Release\RunStutterFix.pdb

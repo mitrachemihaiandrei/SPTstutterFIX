@@ -1,0 +1,9 @@
+E:\FT\SPT\DLLS\RunStutterFix\bin\Debug\net472\RunStutterFix.dll
+E:\FT\SPT\DLLS\RunStutterFix\bin\Debug\net472\RunStutterFix.pdb
+E:\FT\SPT\DLLS\RunStutterFix\obj\Debug\net472\RunStutterFix.csproj.AssemblyReference.cache
+E:\FT\SPT\DLLS\RunStutterFix\obj\Debug\net472\RunStutterFix.GeneratedMSBuildEditorConfig.editorconfig
+E:\FT\SPT\DLLS\RunStutterFix\obj\Debug\net472\RunStutterFix.AssemblyInfoInputs.cache
+E:\FT\SPT\DLLS\RunStutterFix\obj\Debug\net472\RunStutterFix.AssemblyInfo.cs
+E:\FT\SPT\DLLS\RunStutterFix\obj\Debug\net472\RunStutterFix.csproj.CoreCompileInputs.cache
+E:\FT\SPT\DLLS\RunStutterFix\obj\Debug\net472\RunStutterFix.dll
+E:\FT\SPT\DLLS\RunStutterFix\obj\Debug\net472\RunStutterFix.pdb
